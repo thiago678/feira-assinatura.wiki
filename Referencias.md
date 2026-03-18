@@ -1,7 +1,5 @@
 # Referências
 
-Links rápidos: [[Home]] • [[N1-Storyboard]] • [[N1-Diagrama-Dominio]] • [[Planejamento]] • [[Contribuicao-Individual]] • [[Referencias]]
-
 ## Livro Obrigatório
 
 BEZERRA, E. *Princípios de análise e projeto de sistemas com UML.*
