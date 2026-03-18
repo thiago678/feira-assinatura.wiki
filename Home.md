@@ -11,8 +11,3 @@ Integrantes: Thiago Azevedo | Julia Oliviera Pestana
 
 ## N2
 *(será adicionado na segunda etapa)*
-```
-
-Mensagem do commit:
-```
-Wiki: cria página Home com índice das entregas
