@@ -1,7 +1,7 @@
-# Wiki — Feira na Assinatura
+# Wiki — Santa Xepa
 
 **Projeto de Software — Mackenzie CC**  
-Integrantes: Thiago Azevedo | Julia Oliviera Pestana
+Integrantes: Thiago Azevedo | Júlia de Oliveira Pestana
 
 ---
 
@@ -10,4 +10,4 @@ Integrantes: Thiago Azevedo | Julia Oliviera Pestana
 - [[N1-Diagrama-Dominio]] — Diagrama de Classes de Domínio (30%)
 
 ## N2
-*(será adicionado na segunda etapa)*
+*Será adicionado na segunda etapa*
