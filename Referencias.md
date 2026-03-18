@@ -48,10 +48,6 @@ FIGMA, INC. *Figma.*
 Ferramenta utilizada para criação do protótipo de telas.
 Disponível em: https://www.figma.com/.
 
-JGRAPH LTD. *diagrams.net (draw.io).*
-Ferramenta utilizada para construção dos diagramas UML.
-Disponível em: https://www.draw.io/.
-
 GITHUB, INC. *GitHub Wiki.*
 Ferramenta utilizada para documentação do projeto.
 Disponível em: https://github.com/.
