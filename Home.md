@@ -2,7 +2,7 @@
 ## Sistema de assinatura semanal de hortifruti com montagem de cesta personalizada.
 
 **Projeto de Software — Mackenzie CC**  
-Integrantes: Thiago Azevedo | Júlia de Oliveira Pestana
+Integrantes: Júlia de Oliveira Pestana | Thiago Azevedo Bezerra de Menezes
 
 ---
 
