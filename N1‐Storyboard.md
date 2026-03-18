@@ -1,7 +1,5 @@
 # N1 — Storyboard: Protótipo de Telas
 
-Links rápidos: [[Home]] • [[N1-Storyboard]] • [[N1-Diagrama-Dominio]] • [[Planejamento]] • [[Contribuicao-Individual]] • [[Referencias]]
-
 **Caso de uso:** Assinar Serviço de Feira  
 **Ferramenta:** Figma  
 **Entrega:** 10% da N1
