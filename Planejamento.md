@@ -1,7 +1,5 @@
 # Planejamento
 
-Links rápidos: [[Home]] • [[N1-Storyboard]] • [[N1-Diagrama-Dominio]] • [[Planejamento]] • [[Contribuicao-Individual]] • [[Referencias]]
-
 ## Sprints e Entregas
 
 - **Sprint 1**: Setup do repositório (README, .gitignore, Wiki) + Protótipo de telas no Figma (Storyboard).
