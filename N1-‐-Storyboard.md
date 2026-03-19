@@ -1,6 +1,5 @@
 # N1 — Storyboard: Protótipo de Telas
 
-**Caso de uso:** Assinar Serviço de Feira  
 **Ferramenta:** Figma  
 **Entrega:** 10% da N1
 
@@ -8,6 +7,8 @@
 [Acesse o protótipo no Figma](https://www.figma.com/proto/DPKUdoKLPcSA6tOqEkRcLB/Santa-Xepa?node-id=1-873&t=zMpeURVLiNSlvlQp-1)
 
 ## Sequência de telas — fluxo principal
+
+<img width="413" height="824" alt="image" src="https://github.com/user-attachments/assets/af076c4f-24c2-4dbd-8fbd-18ca8452f446" />
 
 
 ### Telas do fluxo principal
