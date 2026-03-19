@@ -4,11 +4,13 @@
 **Entrega:** 10% da N1
 
 ## Link do Figma
-[Acesse o protótipo no Figma](https://www.figma.com/proto/DPKUdoKLPcSA6tOqEkRcLB/Santa-Xepa?node-id=1-873&t=zMpeURVLiNSlvlQp-1)
+[Acesse o protótipo no Figma](https://www.figma.com/proto/DPKUdoKLPcSA6tOqEkRcLB/Santa-Xepa?node-id=1-873&t=zMpeURVLiNSlvlQp-1) 
 
 ## Sequência de telas — fluxo principal
 
-<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/af076c4f-24c2-4dbd-8fbd-18ca8452f446" />
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/af076c4f-24c2-4dbd-8fbd-18ca8452f446" /> 
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/6a25df7d-184f-49e9-9027-850208d4021f" />
+
 
 
 ### Telas do fluxo principal
