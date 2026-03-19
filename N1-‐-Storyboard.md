@@ -5,7 +5,7 @@
 **Entrega:** 10% da N1
 
 ## Link do Figma
-[Acesse o protótipo no Figma](https://www.figma.com/design/DPKUdoKLPcSA6tOqEkRcLB/Sem-t%C3%ADtulo?node-id=0-1&t=JDvb6miX3H4M5w1D-1)
+[Acesse o protótipo no Figma](https://www.figma.com/proto/DPKUdoKLPcSA6tOqEkRcLB/Santa-Xepa?node-id=1-873&t=zMpeURVLiNSlvlQp-1)
 
 ## Sequência de telas — fluxo principal
 
