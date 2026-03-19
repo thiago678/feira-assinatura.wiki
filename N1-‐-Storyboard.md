@@ -24,8 +24,8 @@
 7. **Tela de resumo da cesta** — o sistema exibe os produtos selecionados na cesta 
 8. **Tela de endereço** — o sistema exibe solicitação do endereço de entrega; o assinante preenche e confirma
 9. **Tela de pagamento** — o sistema exibe o plano selecionado com o valor semanal e solicita os dados do cartão de crédito (número, CPF, CVV, nome do titular)
-10. **Tela de confirmação** — o sistema confirma a assinatura com sucesso, exibe o plano contratado e o número de protocolo gerado
+10. **Tela de confirmação** — o sistema confirma a assinatura com sucesso, exibe o plano contratado e o número de protocolo gerado |
 
-<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/af076c4f-24c2-4dbd-8fbd-18ca8452f446" /> 
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/af076c4f-24c2-4dbd-8fbd-18ca8452f446" />| 
 
 ## Vídeo explicativo
