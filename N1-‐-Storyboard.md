@@ -8,7 +8,7 @@
 
 ## Sequência de telas — fluxo principal
 
-<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/af076c4f-24c2-4dbd-8fbd-18ca8452f446" />
+<img width="200" height="500" alt="image" src="https://github.com/user-attachments/assets/af076c4f-24c2-4dbd-8fbd-18ca8452f446" />
 
 
 ### Telas do fluxo principal
