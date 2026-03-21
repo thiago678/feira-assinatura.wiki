@@ -16,9 +16,9 @@
 
 ## Divisão de Responsabilidades
 
+- **Júlia**
+
 - **Thiago**
-  
-- **Julia**
   
 
 ## Critérios de Sucesso
