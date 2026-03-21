@@ -7,8 +7,8 @@ Integrantes: Júlia de Oliveira Pestana | Thiago Azevedo Bezerra de Menezes
 ---
 
 ## N1 - Análise de Requisitos
-- [[N1 ‐ Storyboard]] — Protótipo de Telas (10%)
-- [[N1 ‐ Diagrama de Classes de Domínio]] — Diagrama de Classes de Domínio (30%)
+- [[N1 ‐ Storyboard]] — Protótipo de Telas
+- [[N1 ‐ Diagrama de Classes de Domínio]] — Diagrama de Classes de Domínio
 
 ## N2 - Análise de Requisitos
 *Será desenvolvido na próxima etapa*
