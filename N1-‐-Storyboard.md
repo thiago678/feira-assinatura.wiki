@@ -1,7 +1,6 @@
 # N1 — Storyboard: Protótipo de Telas
 
 **Ferramenta:** Figma  
-**Entrega:** 10% da N1
 
 ## Link do Figma
 [Acesse o protótipo no Figma](https://www.figma.com/proto/DPKUdoKLPcSA6tOqEkRcLB/Santa-Xepa?node-id=1-873&t=zMpeURVLiNSlvlQp-1) 
