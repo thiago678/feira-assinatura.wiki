@@ -50,3 +50,5 @@ A partir da identificação de substantivos mencionados na descrição do projet
 <img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/af076c4f-24c2-4dbd-8fbd-18ca8452f446" />
 
 ## Vídeo explicativo
+
+https://youtu.be/NICKywsdZA4
