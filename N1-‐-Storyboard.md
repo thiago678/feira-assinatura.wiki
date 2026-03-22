@@ -5,6 +5,18 @@
 ## Link do Figma
 [Acesse o protótipo no Figma](https://www.figma.com/proto/DPKUdoKLPcSA6tOqEkRcLB/Santa-Xepa?node-id=1-873&t=zMpeURVLiNSlvlQp-1) 
 
+## Classes candidatas
+
+A partir da identificação de substantivos mencionados na descrição do projeto, temos a seguinte lista de classes candidatas:
+
+- Assinante
+- Plano
+- Assinatura
+- Produto
+- Cesta
+- Endereço
+- Pagamento
+
 ### Telas do fluxo principal
 
 1. **Tela de autenticação** — o assinante informa o número de celular e solicita o código de confirmação por SMS
