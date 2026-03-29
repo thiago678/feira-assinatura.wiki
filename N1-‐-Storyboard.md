@@ -9,13 +9,33 @@
 
 A partir da identificação de substantivos mencionados na descrição do projeto, temos a seguinte lista de classes candidatas:
 
+
 - Assinante
-- Plano
-- Assinatura
-- Produto
-- Cesta
-- Endereço
-- Pagamento
+
+- VerificacaoSMS (Segurança)
+
+- Endereço (Logística)
+
+- Assinatura (Contrato)
+
+- Plano (Regras de Negócio)
+ 
+- PreferenciaEntrega (Customização)
+
+- Compra (Evento Financeiro - gera o faturamento)
+
+- Pagamento (Transação)
+
+- Cesta (A entrega do período)
+
+- ItemCesta (Associação Cesta-Produto)
+
+- Produto (Catálogo Base)
+
+- CatalogoProdutos (Gestão Semanal)
+
+- HistoricoStatus (Auditoria/Logs)
+
 
 ### Telas do fluxo principal
 
