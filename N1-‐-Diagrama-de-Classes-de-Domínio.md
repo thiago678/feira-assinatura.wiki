@@ -34,7 +34,7 @@ A partir da identificação de substantivos mencionados na descrição do projet
 
 ## Diagrama
 
-![UML_final_ptint](https://github.com/user-attachments/assets/878ffea0-dbb6-4785-953a-fa0fde9f5c81)
+![UML_final](https://github.com/user-attachments/assets/d76e2eb8-d877-4f33-86a8-ad1f323c6656)
 
 
 ## Vídeo explicativo
