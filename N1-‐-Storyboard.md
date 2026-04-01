@@ -1,4 +1,4 @@
-# N1 — Storyboard: Protótipo de Telas
+Protótipo de Telas
 
 **Ferramenta:** Figma  
 
