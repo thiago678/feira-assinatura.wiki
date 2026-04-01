@@ -41,4 +41,4 @@ Sequência de navegação do fluxo principal (caminho feliz).
 
 ## Vídeo explicativo
 
-https://youtu.be/NICKywsdZA4
+https://www.youtube.com/watch?v=kRxFOeGHjvs
