@@ -1,5 +1,3 @@
-# N1 — Diagrama de Classes de Domínio
-
 **Caso de uso:** Assinar Serviço de Feira  
 
 ## Classes candidatas
