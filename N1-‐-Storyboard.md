@@ -5,37 +5,7 @@
 ## Link do Figma
 [Acesse o protótipo no Figma](https://www.figma.com/proto/DPKUdoKLPcSA6tOqEkRcLB/Santa-Xepa?node-id=1-873&t=zMpeURVLiNSlvlQp-1) 
 
-## Classes candidatas
-
-A partir da identificação de substantivos mencionados na descrição do projeto, temos a seguinte lista de classes candidatas:
-
-
-- Assinante
-
-- VerificacaoSMS (Segurança)
-
-- Endereço (Logística)
-
-- Assinatura (Contrato)
-
-- Plano (Regras de Negócio)
- 
-- PreferenciaEntrega (Customização)
-
-- Compra (Evento Financeiro - gera o faturamento)
-
-- Pagamento (Transação)
-
-- Cesta (A entrega do período)
-
-- ItemCesta (Associação Cesta-Produto)
-
-- Produto (Catálogo Base)
-
-- CatalogoProdutos (Gestão Semanal)
-
-- HistoricoStatus (Auditoria/Logs)
-
+Sequência de navegação do fluxo principal (caminho feliz).
 
 ### Telas do fluxo principal
 
