@@ -36,3 +36,4 @@ A partir da identificação de substantivos mencionados na descrição do projet
 
 
 ## Vídeo explicativo
+https://youtu.be/NICKywsdZA4
