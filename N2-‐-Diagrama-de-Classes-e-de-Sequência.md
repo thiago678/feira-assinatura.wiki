@@ -35,9 +35,7 @@ O diagrama abaixo representa o modelo de domínio completo, contemplando atribut
 ### Principais decisões de modelagem
 
 - **Encapsulamento:** atributos privados (`-`) acessados via métodos públicos (`+`) para preservar a integridade do estado.
-- **Composição vs. Agregação:** `Ass
-<img width="2581" height="2012" alt="Diagrama de classes N2 Final" src="https://github.com/user-attachments/assets/f71b0fd1-b3ef-4aa5-a74c-6915daecdc75" />
-inatura → Cesta` é composição (a Cesta não existe sem a Assinatura). `Assinatura → Endereco` é agregação (o Endereço pode existir independentemente).
+- **Composição vs. Agregação:** `Assinatura → Cesta` é composição (a Cesta não existe sem a Assinatura). `Assinatura → Endereco` é agregação (o Endereço pode existir independentemente).
 - **Uso de enums:** `StatusAssinatura`, `StatusPagamento`, `StatusCesta`, `StatusEntrega`, `TipoPlano`, `TipoProduto`, `Periodicidade`, `DiaSemana` e `Turno` substituem strings soltas, eliminando inconsistências.
 - **Separação `ItemCatalogo` × `ItemCesta`:** desacopla o catálogo semanal das cestas já confirmadas, permitindo evolução do catálogo sem impacto retroativo.
 - **`HistoricoStatus` transversal:** centraliza a auditoria de mudanças de estado de todas as entidades, aplicando o princípio da Responsabilidade Única.
