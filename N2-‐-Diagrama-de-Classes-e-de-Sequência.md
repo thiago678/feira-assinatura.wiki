@@ -64,6 +64,6 @@ O diagrama de sequência abaixo ilustra o fluxo de interação entre os objetos 
 
 ## Vídeo explicativo
 
-
+https://www.youtube.com/watch?v=0ZbqSzS7Esc
 
 ---
