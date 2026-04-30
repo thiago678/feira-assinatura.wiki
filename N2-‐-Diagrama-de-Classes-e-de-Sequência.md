@@ -1,5 +1,3 @@
-# N2 - Diagrama de Classes e de Sequência
-
 **Caso de uso:** Assinar Serviço de Feira
 
 ---
