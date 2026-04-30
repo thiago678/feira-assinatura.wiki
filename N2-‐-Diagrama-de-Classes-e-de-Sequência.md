@@ -66,7 +66,8 @@ O diagrama de sequência abaixo ilustra o fluxo de interação entre os objetos 
 
 O diagrama de sequência abaixo ilustra o fluxo de interação entre os objetos durante o caso de uso **Assinar Serviço de Feira**, seguindo o padrão **MVC** com a separação entre interface (`«boundary» guiSantaXepa`), controle (`«controller» ctlSantaXepa`) e as entidades de domínio.
 
-![Diagrama de Sequência - N2](./imagens/diagrama_sequencia_n2.png)
+<img width="1000" height="800" alt="diagrama_sequencia_corrigido (1)" src="https://github.com/user-attachments/assets/cc5c1ea8-b238-48e6-b30e-e3cf0c86ec16" />
+
 
 ### Atores e objetos participantes
 
