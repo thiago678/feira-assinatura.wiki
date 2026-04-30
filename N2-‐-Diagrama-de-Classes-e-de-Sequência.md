@@ -67,8 +67,3 @@ O diagrama de sequência abaixo ilustra o fluxo de interação entre os objetos 
 
 
 ---
-
-## Referências
-
-- Diagrama de classes (arquivo fonte): [`[Diagrama_de_classes_N2_Final.drawio](https://claude.ai/chat/diagramas/Diagrama_de_classes_N2_Final.drawio)`](./diagramas/Diagrama_de_classes_N2_Final.drawio)
-- Diagrama de sequência (arquivo fonte): [`[Diagrama_de_sequencia_N2.drawio](https://claude.ai/chat/diagramas/Diagrama_de_sequencia_N2.drawio)`](./diagramas/Diagrama_de_sequencia_N2.drawio)
