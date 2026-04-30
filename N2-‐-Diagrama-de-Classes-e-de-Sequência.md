@@ -24,7 +24,7 @@ A partir do refinamento do modelo de domínio realizado na N1, o diagrama de cla
 
 ---
 
-## Diagrama de Classes
+## Diagrama de Classes de Projeto
 
 O diagrama abaixo representa o modelo de domínio completo, contemplando atributos, métodos, visibilidades, multiplicidades e os relacionamentos de associação, agregação e composição.
 
@@ -45,7 +45,8 @@ O diagrama abaixo representa o modelo de domínio completo, contemplando atribut
 
 O diagrama de sequência abaixo ilustra o fluxo de interação entre os objetos durante o caso de uso **Assinar Serviço de Feira**, desde o cadastro do assinante até a confirmação da primeira entrega.
 
-<img width="800" height="600" alt="Diagrama de classes N2 Final" src="https://github.com/user-attachments/assets/0b106442-77e4-46f0-9b0e-49d83e7eea5d" />
+<img width="800" height="600" alt="diagrama_sequencia_corrigido (1) (1)" src="https://github.com/user-attachments/assets/9b814558-2974-4057-aabc-e8f0e1bd7357" />
+
 
 
 ### Fluxo principal
