@@ -45,8 +45,8 @@ O diagrama abaixo representa o modelo de domínio completo, contemplando atribut
 
 O diagrama de sequência abaixo ilustra o fluxo de interação entre os objetos durante o caso de uso **Assinar Serviço de Feira**, desde o cadastro do assinante até a confirmação da primeira entrega.
 
-<img width="1000" height="800" alt="image" src="https://github.com/user-attachments/assets/fc5dc9bf-aa60-4315-9d76-7f22857df363" />
 
+<img width="1000" height="800" alt="Diagrama de classes N2 Final" src="https://github.com/user-attachments/assets/dc377fd1-813e-4afc-bcc3-4d7fe7fd3034" />
 
 
 ### Fluxo principal
