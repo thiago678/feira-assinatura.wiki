@@ -41,8 +41,6 @@ O diagrama abaixo representa o modelo de domínio completo, contemplando atribut
 
 ---
 
-## Diagrama de Classes de Projeto
-
 O diagrama de sequência abaixo ilustra o fluxo de interação entre os objetos durante o caso de uso **Assinar Serviço de Feira**, desde o cadastro do assinante até a confirmação da primeira entrega.
 
 
