@@ -12,4 +12,4 @@ Integrantes: Júlia de Oliveira Pestana | Thiago Azevedo Bezerra de Menezes
 
 ## N2 - Análise de Requisitos
 - [[N2 ‐ Diagrama de Sequência e Diagrama de Classes de Projeto]] - Diagrama de Classes de Domínio (Corrigidos com Métodos) e de Sequência
-- [[N2 - Atividade PRJ 3 –Implementação doCenário do Caso de Uso]]
+- [[N2 ‐ Atividade PRJ 3 –Implementação doCenário do Caso de Uso]]
