@@ -94,7 +94,6 @@ A separação rígida entre Boundary e Controller permite **substituir a interfa
  
 O modelo contempla **15 classes de domínio** identificadas no refinamento da N1, com atributos, métodos, visibilidades, multiplicidades e relacionamentos.
  
-> Imagem: anexar `Diagrama de classes N2 Final.drawio` exportado como PNG
  
 | # | Classe | Categoria | Responsabilidade |
 |---|--------|-----------|-----------------|
@@ -170,7 +169,6 @@ O modelo contempla **15 classes de domínio** identificadas no refinamento da N1
  
 ### Diagrama de Sequência
  
-> Imagem: anexar `diagrama_sequencia.drawio` exportado como PNG
  
 #### Participantes
  
