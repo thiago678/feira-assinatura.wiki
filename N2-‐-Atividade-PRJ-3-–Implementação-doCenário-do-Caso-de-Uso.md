@@ -31,21 +31,49 @@ A implementação traduz fielmente o **Diagrama de Sequência UML** da fase de a
  
 ```
 feira-assinatura/
-├── data/                       arquivos CSV gerados em runtime
+├── data/                          arquivos CSV gerados em runtime
 ├── docs/
-│   ├── diagramas/              .drawio (classes, sequência)
-│   └── storyboard/             protótipo de telas (Figma)
-├── src/santaxepa/
-│   ├── Main.java
-│   ├── boundary/
-│   │   └── GuiSantaXepa.java       boundary console
-│   ├── controller/
-│   │   └── CtlSantaXepa.java
-│   ├── entity/                 15 entidades de domínio
-│   ├── enums/                  8 enums de status/tipo
-│   └── persistence/
-│       └── ArquivoCSV.java
-└── santa-xepa-spring/          projeto web Spring Boot (ApiController.java)
+│   ├── diagramas/                 .drawio (classes, sequência)
+│   └── storyboard/                protótipo de telas (Figma)
+└── santa-xepa-spring/             único projeto — console + web
+    └── src/main/java/com/santaxepa/
+        ├── SantaXepaApplication.java
+        ├── Main.java
+        ├── boundary/
+        │   ├── GuiSantaXepa.java  boundary console
+        │   └── ApiController.java boundary REST (Spring)
+        ├── controller/
+        │   └── CtlSantaXepa.java
+        ├── entity/                15 entidades de domínio
+        │   ├── Assinante.java
+        │   ├── Assinatura.java
+        │   ├── CartaoCredito.java
+        │   ├── CatalogoProdutos.java
+        │   ├── Cesta.java
+        │   ├── Endereco.java
+        │   ├── Entrega.java
+        │   ├── HistoricoStatus.java
+        │   ├── ItemCatalogo.java
+        │   ├── ItemCesta.java
+        │   ├── Pagamento.java
+        │   ├── Planos.java
+        │   ├── PreferenciaEntrega.java
+        │   ├── Produto.java
+        │   └── VerificacaoSMS.java
+        ├── entity/enums/          8 enums
+        │   ├── MetodoDePagamento.java
+        │   ├── StatusAssinante.java
+        │   ├── StatusAssinatura.java
+        │   ├── StatusCesta.java
+        │   ├── StatusEntrega.java
+        │   ├── StatusPagamento.java
+        │   ├── StatusVerificacao.java
+        │   └── TipoProduto.java
+        ├── persistence/
+        │   └── ArquivoCSV.java
+        └── resources/
+            └── static/
+                └── index.html     front-end
 ```
  
 ---
